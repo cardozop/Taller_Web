@@ -1,0 +1,86 @@
+# Configuraciones privadas de NetBeans
+nbproject/private/
+
+# Archivos generados
+build/
+dist/
+jasper-deps/target/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de respaldo
+*.bak
+*.old
+
+# Configuración local
+.env
+.env.*
+!.env.example
+
+# Configuración privada de NetBeans
+nbproject/private/
+
+# Archivos generados
+build/
+dist/
+jasper-deps/target/
+
+# Respaldos de bases de datos con información de prueba
+FRT2026_para_trasladar.sql
+
+# Configuración y secretos
+.env
+.env.*
+!.env.example
+
+# Archivos temporales
+*.bak
+*.old
+.DS_Store
+Thumbs.db
+# Configuración privada de NetBeans
+nbproject/private/
+
+# Archivos generados
+build/
+dist/
+jasper-deps/target/
+
+# Respaldos de bases de datos con información de prueba
+FRT2026_para_trasladar.sql
+
+# Configuración y secretos
+.env
+.env.*
+!.env.example
+
+# Archivos temporales
+*.bak
+*.old
+.DS_Store
+Thumbs.db
+# NetBeans: configuraciones privadas
+nbproject/private/
+
+# Archivos generados
+build/
+dist/
+jasper-deps/target/
+
+# Base de datos con datos de prueba
+FRT2026_para_trasladar.sql
+
+# Secretos y configuración local
+.env
+.env.*
+!.env.example
+*.properties.local
+
+# Temporales
+*.bak
+*.old
+.DS_Store
+Thumbs.db
+
