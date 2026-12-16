@@ -20,7 +20,19 @@ The application includes management modules for workshop records, user access, a
 - **PDF reports:** Generate reports using JasperReports.
 - **Database integration:** Store and retrieve information using MySQL.
 - **User interface:** Responsive styling, navigation, and dark mode.
+## Screenshots
 
+### Login
+![Login Screen](screenshots/login.png)
+
+### Main Dashboard
+![Main Dashboard](screenshots/dashboard.png)
+
+### Vehicle Management
+![Vehicle Management](screenshots/vehicles.png)
+
+### PDF Reports
+![PDF Reports](screenshots/reports.png)
 ## Technologies
 
 | Technology | Purpose |
